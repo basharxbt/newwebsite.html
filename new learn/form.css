@@ -1,0 +1,26 @@
+.me{
+    
+    width: 200px;
+    
+}
+.me img{
+
+    width: 100%;
+}
+nav a{
+    color: black;
+    font-size: 1em;
+}
+
+.feedback label{
+    display: block;
+}
+
+.last{
+
+    display: block;
+}
+
+fieldset{
+    padding: 20px;
+   
